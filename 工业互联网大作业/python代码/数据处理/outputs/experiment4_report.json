@@ -1,0 +1,78 @@
+{
+  "source": {
+    "source": "csv",
+    "raw_rows": 500,
+    "input_csv": "D:\\python\\SmartFactoryEnergy\\aliyun_experiment4\\outputs\\smart_factory_regression.csv"
+  },
+  "cleaning_report": {
+    "input_rows": 500,
+    "clean_rows": 498,
+    "invalid_rows": 0,
+    "duplicate_rows": 2,
+    "clipped_counts": {
+      "AT": 0,
+      "V": 0,
+      "AP": 0,
+      "RH": 0,
+      "PE": 0
+    }
+  },
+  "split": {
+    "train_rows": 398,
+    "test_rows": 100,
+    "train_ratio": 0.8
+  },
+  "correlation_matrix": {
+    "AT": {
+      "AT": 1.0,
+      "V": 0.966914,
+      "AP": -0.26833,
+      "RH": 0.624613,
+      "PE": -0.994143
+    },
+    "V": {
+      "AT": 0.966914,
+      "V": 1.0,
+      "AP": -0.25821,
+      "RH": 0.64151,
+      "PE": -0.980333
+    },
+    "AP": {
+      "AT": -0.26833,
+      "V": -0.25821,
+      "AP": 1.0,
+      "RH": -0.046228,
+      "PE": 0.318072
+    },
+    "RH": {
+      "AT": 0.624613,
+      "V": 0.64151,
+      "AP": -0.046228,
+      "RH": 1.0,
+      "PE": -0.668094
+    },
+    "PE": {
+      "AT": -0.994143,
+      "V": -0.980333,
+      "AP": 0.318072,
+      "RH": -0.668094,
+      "PE": 1.0
+    }
+  },
+  "model": {
+    "intercept": 256.614572,
+    "coefficients": {
+      "AT": -1.350064,
+      "V": -0.419923,
+      "AP": 0.250034,
+      "RH": -0.059996
+    }
+  },
+  "metrics": {
+    "samples": 100,
+    "mae": 0.002694,
+    "mse": 1e-05,
+    "rmse": 0.003157,
+    "r2": 1.0
+  }
+}

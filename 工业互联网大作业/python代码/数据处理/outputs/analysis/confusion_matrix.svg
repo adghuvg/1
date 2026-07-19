@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="430" viewBox="0 0 520 430">
+  <rect width="100%" height="100%" fill="#ffffff" />
+  <text x="42" y="38" font-size="20" font-weight="700">混淆矩阵</text>
+  <text x="290" y="74" font-size="14" text-anchor="middle">预测正常</text>
+  <text x="420" y="74" font-size="14" text-anchor="middle">预测告警</text>
+  <text x="110" y="167" font-size="14" text-anchor="middle">实际正常</text>
+  <text x="110" y="297" font-size="14" text-anchor="middle">实际告警</text>
+  <rect x="160" y="95" width="130" height="130" fill="rgba(50,103,214,0.850)" stroke="#ffffff" /><text x="225.0" y="149" font-size="18" text-anchor="middle" font-weight="700">TN</text><text x="225.0" y="181" font-size="28" text-anchor="middle">71</text><rect x="290" y="95" width="130" height="130" fill="rgba(50,103,214,0.250)" stroke="#ffffff" /><text x="355.0" y="149" font-size="18" text-anchor="middle" font-weight="700">FP</text><text x="355.0" y="181" font-size="28" text-anchor="middle">0</text><rect x="160" y="225" width="130" height="130" fill="rgba(50,103,214,0.250)" stroke="#ffffff" /><text x="225.0" y="279" font-size="18" text-anchor="middle" font-weight="700">FN</text><text x="225.0" y="311" font-size="28" text-anchor="middle">0</text><rect x="290" y="225" width="130" height="130" fill="rgba(50,103,214,0.504)" stroke="#ffffff" /><text x="355.0" y="279" font-size="18" text-anchor="middle" font-weight="700">TP</text><text x="355.0" y="311" font-size="28" text-anchor="middle">30</text>
+</svg>

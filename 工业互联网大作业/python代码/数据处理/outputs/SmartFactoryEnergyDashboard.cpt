@@ -1,0 +1,1135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WorkBook xmlVersion="20170720" releaseVersion="10.0.0">
+<TableDataMap/>
+<ReportWebAttr>
+<ServerPrinter/>
+<WebPageContent>
+<ToolBars>
+<ToolBarManager>
+<Location><Embed position="1"/></Location>
+<ToolBar/>
+</ToolBarManager>
+</ToolBars>
+<WebPage isPage="false" showAsImage="false" autoScale="false" tdHeavy="false"/>
+</WebPageContent>
+</ReportWebAttr>
+<ElementCaseMobileAttr>
+<ElementCaseMobileAttrProvider horizontal="1" vertical="1" zoom="true" refresh="false" isUseHTML="false" isMobileCanvasSize="false" appearRefresh="false" allowFullScreen="false"/>
+</ElementCaseMobileAttr>
+<Report class="com.fr.report.worksheet.WorkSheet" name="智能工厂驾驶舱">
+<ReportPageAttr><HR/><FR/><HC/><FC/></ReportPageAttr>
+<ColumnPrivilegeControl/>
+<RowPrivilegeControl/>
+<RowHeight defaultValue="723900"><![CDATA[723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900,723900]]></RowHeight>
+<ColumnWidth defaultValue="2743200"><![CDATA[3657600,3657600,3657600,3657600,3657600,3657600,3657600,3657600,3657600,3657600]]></ColumnWidth>
+<CellElementList>
+<C c="0" r="0" cs="10" rs="2" s="0">
+<O>
+<![CDATA[智能工厂设备能耗与告警监测驾驶舱]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="2" cs="10" s="4">
+<O>
+<![CDATA[数据来源：Python 仿真设备数据 + 本地分析结果；用于 FineReport 作业展示]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="4" cs="10" s="1">
+<O>
+<![CDATA[一、核心 KPI 指标]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="5" s="2">
+<O>
+<![CDATA[样本数]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="5" s="2">
+<O>
+<![CDATA[清洗后样本]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="5" s="2">
+<O>
+<![CDATA[累计能耗(kWh)]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="5" s="2">
+<O>
+<![CDATA[平均功率(kW)]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="5" s="2">
+<O>
+<![CDATA[平均温度(°C)]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="5" s="2">
+<O>
+<![CDATA[平均电流(A)]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="5" s="2">
+<O>
+<![CDATA[告警率]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="5" s="2">
+<O>
+<![CDATA[AUC]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="6" s="3">
+<O>
+<![CDATA[500]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="6" s="3">
+<O>
+<![CDATA[500]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="6" s="3">
+<O>
+<![CDATA[52.85]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="6" s="3">
+<O>
+<![CDATA[12.68]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="6" s="3">
+<O>
+<![CDATA[41.35]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="6" s="3">
+<O>
+<![CDATA[19.97]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="6" s="3">
+<O>
+<![CDATA[29.2%]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="7" r="6" s="3">
+<O>
+<![CDATA[1.000]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="8" cs="10" s="1">
+<O>
+<![CDATA[二、能耗趋势与温度/电流/功率变化]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="9" s="2">
+<O>
+<![CDATA[小时]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="9" s="2">
+<O>
+<![CDATA[样本数]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="9" s="2">
+<O>
+<![CDATA[平均功率]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="9" s="2">
+<O>
+<![CDATA[平均温度]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="9" s="2">
+<O>
+<![CDATA[平均电流]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="9" s="2">
+<O>
+<![CDATA[累计能耗]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="9" s="2">
+<O>
+<![CDATA[告警次数]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="10" s="3">
+<O>
+<![CDATA[7]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="10" s="3">
+<O>
+<![CDATA[60]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="10" s="3">
+<O>
+<![CDATA[0.0]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="10" s="3">
+<O>
+<![CDATA[26.610167]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="10" s="3">
+<O>
+<![CDATA[0.0]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="10" s="3">
+<O>
+<![CDATA[0.0]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="10" s="3">
+<O>
+<![CDATA[0]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="11" s="3">
+<O>
+<![CDATA[8]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="11" s="3">
+<O>
+<![CDATA[120]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="11" s="3">
+<O>
+<![CDATA[14.393383]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="11" s="3">
+<O>
+<![CDATA[43.553417]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="11" s="3">
+<O>
+<![CDATA[22.668167]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="11" s="3">
+<O>
+<![CDATA[14.39337]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="11" s="3">
+<O>
+<![CDATA[40]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="12" s="3">
+<O>
+<![CDATA[9]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="12" s="3">
+<O>
+<![CDATA[120]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="12" s="3">
+<O>
+<![CDATA[14.397967]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="12" s="3">
+<O>
+<![CDATA[43.12125]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="12" s="3">
+<O>
+<![CDATA[22.74625]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="12" s="3">
+<O>
+<![CDATA[28.79134]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="12" s="3">
+<O>
+<![CDATA[40]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="13" s="3">
+<O>
+<![CDATA[10]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="13" s="3">
+<O>
+<![CDATA[120]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="13" s="3">
+<O>
+<![CDATA[14.3603]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="13" s="3">
+<O>
+<![CDATA[43.662083]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="13" s="3">
+<O>
+<![CDATA[22.55625]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="13" s="3">
+<O>
+<![CDATA[43.15165]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="13" s="3">
+<O>
+<![CDATA[40]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="14" s="3">
+<O>
+<![CDATA[11]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="14" s="3">
+<O>
+<![CDATA[80]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="14" s="3">
+<O>
+<![CDATA[14.547788]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="14" s="3">
+<O>
+<![CDATA[42.987125]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="14" s="3">
+<O>
+<![CDATA[22.87775]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="14" s="3">
+<O>
+<![CDATA[52.85024]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="6" r="14" s="3">
+<O>
+<![CDATA[26]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="16" cs="10" s="1">
+<O>
+<![CDATA[三、设备状态与告警统计]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="17" s="2">
+<O>
+<![CDATA[类别]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="17" s="2">
+<O>
+<![CDATA[状态/告警]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="17" s="2">
+<O>
+<![CDATA[数量]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="17" s="2">
+<O>
+<![CDATA[占比]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="18" s="3">
+<O>
+<![CDATA[设备状态]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="18" s="3">
+<O>
+<![CDATA[Alarm]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="18" s="3">
+<O>
+<![CDATA[146]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="18" s="3">
+<O>
+<![CDATA[29.2%]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="19" s="3">
+<O>
+<![CDATA[设备状态]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="19" s="3">
+<O>
+<![CDATA[Running]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="19" s="3">
+<O>
+<![CDATA[294]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="19" s="3">
+<O>
+<![CDATA[58.8%]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="20" s="3">
+<O>
+<![CDATA[设备状态]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="20" s="3">
+<O>
+<![CDATA[Stop]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="20" s="3">
+<O>
+<![CDATA[60]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="20" s="3">
+<O>
+<![CDATA[12.0%]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="21" s="3">
+<O>
+<![CDATA[告警状态]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="21" s="3">
+<O>
+<![CDATA[Alarm]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="21" s="3">
+<O>
+<![CDATA[146]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="21" s="3">
+<O>
+<![CDATA[29.2%]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="22" s="3">
+<O>
+<![CDATA[告警状态]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="22" s="3">
+<O>
+<![CDATA[Normal]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="22" s="3">
+<O>
+<![CDATA[354]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="22" s="3">
+<O>
+<![CDATA[70.8%]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="24" cs="10" s="1">
+<O>
+<![CDATA[四、描述性统计分析]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="25" s="2">
+<O>
+<![CDATA[字段]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="25" s="2">
+<O>
+<![CDATA[均值]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="25" s="2">
+<O>
+<![CDATA[标准差]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="25" s="2">
+<O>
+<![CDATA[最小值]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="25" s="2">
+<O>
+<![CDATA[中位数]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="25" s="2">
+<O>
+<![CDATA[最大值]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="26" s="3">
+<O>
+<![CDATA[voltage]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="26" s="3">
+<O>
+<![CDATA[380.00258]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="26" s="3">
+<O>
+<![CDATA[0.531425]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="26" s="3">
+<O>
+<![CDATA[379.0]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="26" s="3">
+<O>
+<![CDATA[380.0]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="26" s="3">
+<O>
+<![CDATA[381.0]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="27" s="3">
+<O>
+<![CDATA[current]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="27" s="3">
+<O>
+<![CDATA[19.9734]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="27" s="3">
+<O>
+<![CDATA[8.278423]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="27" s="3">
+<O>
+<![CDATA[0.0]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="27" s="3">
+<O>
+<![CDATA[20.625]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="27" s="3">
+<O>
+<![CDATA[30.78]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="28" s="3">
+<O>
+<![CDATA[power]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="28" s="3">
+<O>
+<![CDATA[12.684042]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="28" s="3">
+<O>
+<![CDATA[5.258176]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="28" s="3">
+<O>
+<![CDATA[0.0]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="28" s="3">
+<O>
+<![CDATA[13.105]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="28" s="3">
+<O>
+<![CDATA[19.681]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="29" s="3">
+<O>
+<![CDATA[energy]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="29" s="3">
+<O>
+<![CDATA[23.263048]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="29" s="3">
+<O>
+<![CDATA[16.703592]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="29" s="3">
+<O>
+<![CDATA[0.0]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="29" s="3">
+<O>
+<![CDATA[22.78864]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="29" s="3">
+<O>
+<![CDATA[52.85024]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="30" s="3">
+<O>
+<![CDATA[temperature]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="30" s="3">
+<O>
+<![CDATA[41.35198]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="30" s="3">
+<O>
+<![CDATA[8.837462]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="30" s="3">
+<O>
+<![CDATA[24.22]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="30" s="3">
+<O>
+<![CDATA[39.37]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="30" s="3">
+<O>
+<![CDATA[56.95]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="31" s="3">
+<O>
+<![CDATA[carbon]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="31" s="3">
+<O>
+<![CDATA[18.261493]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="31" s="3">
+<O>
+<![CDATA[13.11232]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="3" r="31" s="3">
+<O>
+<![CDATA[0.0]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="4" r="31" s="3">
+<O>
+<![CDATA[17.889085]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="5" r="31" s="3">
+<O>
+<![CDATA[41.48744]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="33" cs="10" s="1">
+<O>
+<![CDATA[五、相关性分析结论]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="34" s="2">
+<O>
+<![CDATA[变量关系]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="34" s="2">
+<O>
+<![CDATA[相关系数]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="34" s="2">
+<O>
+<![CDATA[解释]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="35" s="3">
+<O>
+<![CDATA[温度-告警]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="35" s="3">
+<O>
+<![CDATA[0.878229]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="35" s="3">
+<O>
+<![CDATA[温度与告警相关性最高，是告警判断的重要指标]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="36" s="3">
+<O>
+<![CDATA[电流-告警]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="36" s="3">
+<O>
+<![CDATA[0.625976]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="36" s="3">
+<O>
+<![CDATA[电流升高时告警概率明显增加]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="37" s="3">
+<O>
+<![CDATA[功率-告警]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="37" s="3">
+<O>
+<![CDATA[0.625395]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="37" s="3">
+<O>
+<![CDATA[功率升高体现设备负载增大，与告警正相关]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="38" s="3">
+<O>
+<![CDATA[电流-功率]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="38" s="3">
+<O>
+<![CDATA[0.999247]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="38" s="3">
+<O>
+<![CDATA[电流与功率几乎完全同步变化]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="39" s="3">
+<O>
+<![CDATA[能耗-碳排放]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="39" s="3">
+<O>
+<![CDATA[1.0]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="39" s="3">
+<O>
+<![CDATA[碳排放由能耗换算得到，二者高度一致]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="41" cs="10" s="1">
+<O>
+<![CDATA[六、逻辑回归告警预测评价]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="42" s="2">
+<O>
+<![CDATA[评价指标]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="42" s="2">
+<O>
+<![CDATA[数值]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="43" s="3">
+<O>
+<![CDATA[训练集样本数]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="43" s="3">
+<O>
+<![CDATA[399]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="44" s="3">
+<O>
+<![CDATA[测试集样本数]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="44" s="3">
+<O>
+<![CDATA[101]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="45" s="3">
+<O>
+<![CDATA[Accuracy]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="45" s="3">
+<O>
+<![CDATA[1.0]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="46" s="3">
+<O>
+<![CDATA[Precision]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="46" s="3">
+<O>
+<![CDATA[1.0]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="47" s="3">
+<O>
+<![CDATA[Recall]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="47" s="3">
+<O>
+<![CDATA[1.0]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="48" s="3">
+<O>
+<![CDATA[F1]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="48" s="3">
+<O>
+<![CDATA[1.0]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="49" s="3">
+<O>
+<![CDATA[AUC]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="49" s="3">
+<O>
+<![CDATA[1.0]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="51" cs="10" s="1">
+<O>
+<![CDATA[七、混淆矩阵]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="52" s="2">
+<O>
+<![CDATA[实际/预测]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="52" s="2">
+<O>
+<![CDATA[预测正常]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="52" s="2">
+<O>
+<![CDATA[预测告警]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="53" s="3">
+<O>
+<![CDATA[实际正常]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="53" s="3">
+<O>
+<![CDATA[71]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="53" s="3">
+<O>
+<![CDATA[0]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="54" s="3">
+<O>
+<![CDATA[实际告警]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="1" r="54" s="3">
+<O>
+<![CDATA[0]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="2" r="54" s="3">
+<O>
+<![CDATA[30]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="56" cs="10" s="1">
+<O>
+<![CDATA[八、图表批注与作业结论]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+<C c="0" r="57" cs="10" rs="3" s="4">
+<O>
+<![CDATA[设备在 7 点处于停机阶段，能耗接近 0；8 点后进入生产运行，平均功率、温度、电流同步上升，累计能耗持续增加。告警样本占 29.2%，主要伴随温度、电流和功率升高出现。逻辑回归模型在当前仿真数据上的 AUC 为 1.0，说明模型能够很好地区分正常与告警样本。]]></O>
+<PrivilegeControl/>
+<Expand/>
+</C>
+
+</CellElementList>
+<ReportAttrSet><ReportSettings headerHeight="0" footerHeight="0"><PaperSetting/></ReportSettings></ReportAttrSet>
+<ReportWriteAttr/>
+<PrivilegeControl/>
+</Report>
+<ReportParameterAttr>
+<Attributes showWindow="false" delayPlaying="true" windowPosition="1" align="1" useParamsTemplate="false"/>
+</ReportParameterAttr>
+<StyleList>
+<Style horizontal_alignment="0" vertical_alignment="1" imageLayout="1">
+<FRFont name="Microsoft YaHei" style="1" size="180" foreground="-16777216"/>
+<Background name="ColorBackground" color="-1447447"/>
+<Border/>
+</Style>
+<Style horizontal_alignment="0" vertical_alignment="1" imageLayout="1">
+<FRFont name="Microsoft YaHei" style="1" size="110" foreground="-1"/>
+<Background name="ColorBackground" color="-13421773"/>
+<Border/>
+</Style>
+<Style horizontal_alignment="0" vertical_alignment="1" imageLayout="1">
+<FRFont name="Microsoft YaHei" style="1" size="84" foreground="-1"/>
+<Background name="ColorBackground" color="-14575885"/>
+<Border><Top style="1"/><Bottom style="1"/><Left style="1"/><Right style="1"/></Border>
+</Style>
+<Style horizontal_alignment="0" vertical_alignment="1" imageLayout="1">
+<FRFont name="Microsoft YaHei" style="0" size="78" foreground="-16777216"/>
+<Background name="NullBackground"/>
+<Border><Top style="1"/><Bottom style="1"/><Left style="1"/><Right style="1"/></Border>
+</Style>
+<Style horizontal_alignment="1" vertical_alignment="1" imageLayout="1">
+<FRFont name="Microsoft YaHei" style="0" size="82" foreground="-13421773"/>
+<Background name="NullBackground"/>
+<Border/>
+</Style>
+</StyleList>
+<DesignerVersion DesignerVersion="KAA"/>
+<PreviewType PreviewType="0"/>
+<TemplateIdAttMark class="com.fr.base.iofile.attr.TemplateIdAttrMark">
+<TemplateIdAttMark TemplateId="754a1f89-f6ba-4278-9847-a6154af7d64e"/>
+</TemplateIdAttMark>
+</WorkBook>

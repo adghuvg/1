@@ -1,0 +1,94 @@
+{
+  "input_csv": "D:\\python\\SmartFactoryEnergy\\aliyun_experiment4\\outputs\\smart_factory_device_raw.csv",
+  "cleaning_report": {
+    "input_rows": 500,
+    "clean_rows": 500,
+    "invalid_time_rows": 0,
+    "duplicate_rows": 0,
+    "missing_values_filled": {},
+    "outliers_clipped": {}
+  },
+  "descriptive_statistics_csv": "D:\\python\\SmartFactoryEnergy\\aliyun_experiment4\\outputs\\analysis\\descriptive_statistics.csv",
+  "trend_outputs": {
+    "hourly_csv": "D:\\python\\SmartFactoryEnergy\\aliyun_experiment4\\outputs\\analysis\\energy_trend_by_hour.csv",
+    "daily_csv": "D:\\python\\SmartFactoryEnergy\\aliyun_experiment4\\outputs\\analysis\\energy_trend_by_date.csv",
+    "energy_trend_svg": "D:\\python\\SmartFactoryEnergy\\aliyun_experiment4\\outputs\\analysis\\energy_trend.svg",
+    "temperature_current_power_svg": "D:\\python\\SmartFactoryEnergy\\aliyun_experiment4\\outputs\\analysis\\temperature_current_power.svg"
+  },
+  "status_alarm_outputs": {
+    "status_csv": "D:\\python\\SmartFactoryEnergy\\aliyun_experiment4\\outputs\\analysis\\status_statistics.csv",
+    "alarm_csv": "D:\\python\\SmartFactoryEnergy\\aliyun_experiment4\\outputs\\analysis\\alarm_statistics.csv"
+  },
+  "logistic_regression": {
+    "train_rows": 399,
+    "test_rows": 101,
+    "confusion_matrix": {
+      "tn": 71,
+      "fp": 0,
+      "fn": 0,
+      "tp": 30
+    },
+    "metrics": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "auc": 1.0,
+    "model": {
+      "features": [
+        "voltage",
+        "current",
+        "power_factor",
+        "power",
+        "energy",
+        "temperature",
+        "production",
+        "carbon",
+        "hour"
+      ],
+      "bias": -2.84367694,
+      "weights": {
+        "voltage": -0.0030214,
+        "current": 1.36040581,
+        "power_factor": -0.08684542,
+        "power": 1.34605394,
+        "energy": 0.00248504,
+        "temperature": 2.4226602,
+        "production": 0.00128427,
+        "carbon": 0.0024851,
+        "hour": -0.02647213
+      },
+      "scaler": {
+        "mean": {
+          "voltage": 380.02182957393484,
+          "current": 20.17375939849624,
+          "power_factor": 0.8585488721804511,
+          "power": 12.811634085213031,
+          "energy": 23.849516215538845,
+          "temperature": 41.40897243107769,
+          "production": 292.937343358396,
+          "carbon": 18.721870350877193,
+          "hour": 9.12280701754386
+        },
+        "std": {
+          "voltage": 0.5364576826310148,
+          "current": 8.032187283989401,
+          "power_factor": 0.30291919248930577,
+          "power": 5.099550383810933,
+          "energy": 16.69197793332055,
+          "temperature": 8.657130833485322,
+          "production": 205.66956125321596,
+          "carbon": 13.1032026767588,
+          "hour": 1.2511125261608005
+        }
+      }
+    }
+  },
+  "charts": {
+    "correlation_heatmap": "D:\\python\\SmartFactoryEnergy\\aliyun_experiment4\\outputs\\analysis\\correlation_heatmap.svg",
+    "confusion_matrix": "D:\\python\\SmartFactoryEnergy\\aliyun_experiment4\\outputs\\analysis\\confusion_matrix.svg",
+    "roc_curve": "D:\\python\\SmartFactoryEnergy\\aliyun_experiment4\\outputs\\analysis\\roc_curve.svg"
+  },
+  "chart_annotations": "D:\\python\\SmartFactoryEnergy\\aliyun_experiment4\\outputs\\analysis\\图表批注说明.md"
+}
